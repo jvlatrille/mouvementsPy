@@ -1,0 +1,27 @@
+# Environnements virtuels
+.venv/
+.venv_*/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Données & artefacts (volumineux, regenerables)
+data/
+models/*.joblib
+*.npz
+reports/
+.pytest_cache/
+
+# Modeles MediaPipe pre-entraines (telecharges par scripts/download_models.sh)
+models/*.task
+
+# OS / editeurs
+.DS_Store
+.idea/
+.vscode/
+
+# Photos d'origine archivees (volumineuses, remplacees par HaGRID)
+legacy/dataset/

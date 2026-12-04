@@ -1,3 +1,16 @@
-opencv-python 
-mediapipe
-numpy
+# Coeur: detection de la main + video
+mediapipe>=0.10
+opencv-python>=4.8
+numpy>=1.24
+
+# Entrainement du classifieur de gestes
+scikit-learn>=1.3
+joblib>=1.3
+
+# Recuperation du dataset public (HaGRID via Hugging Face)
+# requests n'est pas requis: le telechargement passe par urllib (stdlib)
+huggingface_hub>=0.20
+tqdm>=4.65
+
+# Tests (optionnel): python -m pytest tests/
+pytest>=7.0
